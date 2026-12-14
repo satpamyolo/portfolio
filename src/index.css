@@ -2,6 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-body {
-  @apply bg-slate-950 text-slate-100 font-sans antialiased;
+@layer base {
+  html { scroll-behavior: smooth; background: #0E100F; }
+  body { @apply font-mono antialiased; }
 }
